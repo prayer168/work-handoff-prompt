@@ -1,5 +1,7 @@
 ---
 name: work-handoff-prompt
+metadata:
+  version: 1.0.0
 description: 依目前對話與可驗證專案狀態，產生可一鍵複製、供 Codex、Claude Code 或其他工作階段接續的交接提示詞。使用者要求交接提示詞、複製提示詞接續工作、handoff prompt 或新工作階段繼續時使用。
 ---
 
